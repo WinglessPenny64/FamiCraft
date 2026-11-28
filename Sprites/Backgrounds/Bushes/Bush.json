@@ -13,7 +13,10 @@
 				"Day": {"source": "SnowBush.png"},
 				"Night": {"source": "SnowBushNight.png"}
 			},
-		"Jungle": {"source": "JungleBush.png"},
+		"Jungle": {
+				"Day": {"source": "JungleBush.png"},
+				"Night": {"source": "JungleBushNight.png"}
+			},
 		"Beach": {
 				"Day": {
 					"source": "BeachBush.png",
