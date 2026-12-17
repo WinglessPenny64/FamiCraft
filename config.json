@@ -1,0 +1,11 @@
+{
+	"options": {
+		"Superball Attack": "Disc"
+	},
+	"value_keys": {
+		"Superball Attack": [
+			"Disc",
+			"Snowball"
+		]
+	}
+}

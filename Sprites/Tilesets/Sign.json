@@ -5,11 +5,15 @@
 			"rect": [0, 0, 96, 96]
 		},
 		"Underground": {"link": "Snow"},
+		"Jungle": {"link": "Snow"},
+		"Mountain": {"link": "Snow"},
 		"Desert": {
 			"source": "Sign.png",
 			"rect": [96, 0, 96, 96]
 		},
-		"GhostHouse": {"link": "Underground"},
+		"GhostHouse": {"link": "Snow"},
+		"Underwater": {"link": "Snow"},
+		"CastleWater": {"link": "Snow"},
 		"Snow": {
 			"source": "Sign.png",
 			"rect": [192, 0, 96, 96]
@@ -18,20 +22,21 @@
 			"source": "Sign.png",
 			"rect": [288, 0, 96, 96]
 		},
-		"Space": {
+		"Garden": {
 			"source": "Sign.png",
 			"rect": [0, 96, 96, 96]
 		},
-		"Underwater": {
+		"Space": {"link": "Garden"},
+		"Airship": {"link": "Garden"},
+		"Skyland": {
 			"source": "Sign.png",
 			"rect": [96, 96, 96, 96]
 		},
-		"CastleWater": {"link": "Underwater"},
-		"Volcano": {
+		"Autumn": {
 			"source": "Sign.png",
 			"rect": [192, 96, 96, 96]
 		},
-		"Bonus": {
+		"Volcano": {
 			"source": "Sign.png",
 			"rect": [288, 96, 96, 96]
 		}
