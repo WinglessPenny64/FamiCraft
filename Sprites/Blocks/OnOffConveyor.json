@@ -1,6 +1,3 @@
 {
-	"variations": {
-		"SMB1": {"source": "OnOffConveyorBelt.png"},
-		"SMBS": {"source": "OnOffConveyorBeltSpecial.png"}
-	}
+	"variations": {"source": "OnOffConveyorBelt.png"}
 }
